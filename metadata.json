@@ -1,0 +1,6 @@
+{
+  "name": "THAR 4x4 Off-Road",
+  "description": "Playable mobile and desktop 3D off-road driving game featuring the Thar 4x4 with realistic suspension, mud physics, dynamic sky lighting, and camera controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
